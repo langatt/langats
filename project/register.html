@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Registration</title>
+  <link rel="stylesheet" href="register.css">
+</head>
+<body>
+  <div class="container">
+    <div class="form-container">
+      <h2>User Registration</h2>
+      <form action="register.php" method="POST" id="registerForm">
+        <div class="form-group">
+          <label for="name">Full Names:</label>
+          <input type="text" id="name" name="name" placeholder="Enter your full names" required>
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address:</label>
+          <input type="email" id="email" name="email" placeholder="Enter your email" required>
+        </div>
+
+        <div class="form-group">
+          <label for="idnumber">ID Number:</label>
+          <input type="text" id="idnumber" name="idnumber" placeholder="Enter your ID number" required>
+        </div>
+
+        <div class="form-group">
+          <label for="kcse_year">Year of KCSE:</label>
+          <input type="number" name="kcse_year" placeholder="e.g., 2020" required>
+        </div>
+
+        <div class="form-group">
+          <label for="course">Preferred Course:</label>
+          <select id="course" name="course" required>
+            <option value="">Select a course</option>
+            <option value="Computer Science">Computer Science</option>
+            <option value="Education">Education</option>
+            <option value="Human Resource">Human Resource</option>
+            <option value="Business Management">Business Management</option>
+            <option value="Information Science">Information Science</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="pwd">Password:</label>
+          <input type="password" id="pwd" name="pwd" placeholder="Create a password" required>
+        </div>
+
+        <button type="submit" class="btn">Register</button>
+        <p class="links">Already Registered? <a href="login.html">Log in</a></p>
+      </form>
+    </div>
+  </div>
+</body>
+</html>

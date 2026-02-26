@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Courses</title>
+  <link rel="stylesheet" href="home.css"> 
+</head>
+<body>
+    <h2>Get to know more about Courses</h2>
+  <div class="courses-container">
+    <div class="course-card">
+      <h3>Computer Science</h3>
+      <p>Learn programming, algorithms, and software development.</p>
+    </div>
+    <div class="course-card">
+      <h3>Education</h3>
+      <p>Explore teaching methodologies and educational psychology.</p>
+    </div>
+    <div class="course-card">
+      <h3>Human Resource</h3>
+      <p>Study HR management, recruitment, and employee relations.</p>
+    </div>
+    <div class="course-card">
+      <h3>Business Management</h3>
+      <p>Gain skills in business strategy, finance, and operations.</p>
+    </div>
+    <div class="course-card">
+      <h3>Information Science</h3>
+      <p>Focus on data management, information systems, and technology.</p>
+    </div>
+  </div>
+  <h3>Upload Your Documents</h3>
+
+<form action="upload.php" method="POST" enctype="multipart/form-data">
+  <label>KCSE Certificate:</label><br>
+  <input type="file" name="kcse" required><br><br>
+
+  <label>KCPE Certificate:</label><br>
+  <input type="file" name="kcpe" required><br><br>
+
+  <input type="submit" value="Upload Documents">
+</form> 
+</body>
+</html>
